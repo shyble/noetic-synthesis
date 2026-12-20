@@ -1,0 +1,657 @@
+{
+ "base_label": "starter",
+ "base_hash": "397152f37cc4887d46d65376d54e9461146163c5c545f703f9e203d63288061e",
+ "prior": {
+  "starter_mass": 15.75,
+  "w0": 1.0,
+  "beta": 1.0
+ },
+ "next_id": 7,
+ "learned": [
+  {
+   "id": "a0001",
+   "token": "t_a0001",
+   "name": "whole program of m2_devworlds/f1_s1",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "int"
+   ],
+   "ret": "int",
+   "body": "('ite_i', ('t_s0280', ('var', 'h0')), ('t_s0158', ('var', 'h0')), ('add', ('const', 4), ('var', 'h0')))",
+   "sources": [
+    "m2_devworlds/f1_s1"
+   ],
+   "sessions": [
+    "20261026-020556-f1_s1"
+   ],
+   "derived_from": [
+    "t_s0280",
+    "t_s0158"
+   ],
+   "learned": {
+    "world": "m2_devworlds/f1_s1",
+    "session": "20261026-020556-f1_s1",
+    "run_index": 0,
+    "library_hash": "4b69111528f8524b",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f1_s1"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "int",
+      "min": 1,
+      "max": 56,
+      "n": 10
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f1_s1"
+    ],
+    "confirmations": 2,
+    "note": null
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "int"
+     ],
+     "ret": "int"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "int"
+     ],
+     "int"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "int"
+      ],
+      "int",
+      "func"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a0002",
+   "token": "t_a0002",
+   "name": "whole program of m2_devworlds/f4_s1",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "str"
+   ],
+   "ret": "str",
+   "body": "('ite_s', ('le', ('count_s', ('var', 'h0'), ('const', 'o')), ('const', 0)), ('cat', ('var', 'h0'), ('cat', ('lastc', ('var', 'h0')), ('const', 'o'))), ('cat', ('var', 'h0'), ('const', 'n')))",
+   "sources": [
+    "m2_devworlds/f4_s1"
+   ],
+   "sessions": [
+    "20261026-021530-f4_s1"
+   ],
+   "derived_from": [],
+   "learned": {
+    "world": "m2_devworlds/f4_s1",
+    "session": "20261026-021530-f4_s1",
+    "run_index": 3,
+    "library_hash": "05361f976c97c43b",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f4_s1"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "str",
+      "min_len": 1,
+      "max_len": 12,
+      "n": 9
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f4_s1"
+    ],
+    "confirmations": 1,
+    "note": "fitted threshold set at the prior mode"
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "str"
+     ],
+     "ret": "str"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "str"
+     ],
+     "str"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "str"
+      ],
+      "str",
+      "func"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a0003",
+   "token": "t_a0003",
+   "name": "whole program of m2_devworlds/f7_s1",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "int",
+    "int"
+   ],
+   "ret": "int",
+   "body": "('ite_i', ('le', ('var', 'h0'), ('var', 'h1')), ('const', 0), ('t_s0237', ('var', 'h0')))",
+   "sources": [
+    "m2_devworlds/f7_s1"
+   ],
+   "sessions": [
+    "20261026-022204-f7_s1"
+   ],
+   "derived_from": [
+    "t_s0237"
+   ],
+   "learned": {
+    "world": "m2_devworlds/f7_s1",
+    "session": "20261026-022204-f7_s1",
+    "run_index": 5,
+    "library_hash": "5c081f2c4f6ed554",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f7_s1"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "int",
+      "min": 0,
+      "max": 84,
+      "n": 9
+     },
+     "h1": {
+      "type": "int",
+      "undetermined_threshold": [
+       8,
+       10
+      ]
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f7_s1"
+    ],
+    "confirmations": 2,
+    "note": "fitted threshold set at the prior mode"
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "int",
+      "int"
+     ],
+     "ret": "int"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "int",
+      "int"
+     ],
+     "int"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "int"
+      ],
+      "int",
+      "func"
+     ]
+    ],
+    "natural": {
+     "1": [
+      8,
+      9,
+      10
+     ]
+    }
+   }
+  },
+  {
+   "id": "a0004",
+   "token": "t_a0004",
+   "name": "whole program of m2_devworlds/f2_s2",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "str"
+   ],
+   "ret": "str",
+   "body": "('ite_s', ('vowel', ('var', 'h0')), ('cat', ('var', 'h0'), ('const', 'yay')), ('cat', ('t_s0577', ('var', 'h0'), ('const', 1)), ('const', 'ay')))",
+   "sources": [
+    "m2_devworlds/f2_s2"
+   ],
+   "sessions": [
+    "20261026-023258-f2_s2"
+   ],
+   "derived_from": [
+    "t_s0577"
+   ],
+   "learned": {
+    "world": "m2_devworlds/f2_s2",
+    "session": "20261026-023258-f2_s2",
+    "run_index": 8,
+    "library_hash": "51ac76715d534670",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f2_s2"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "str",
+      "min_len": 1,
+      "max_len": 12,
+      "n": 7
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f2_s2"
+    ],
+    "confirmations": 1,
+    "note": null
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "str"
+     ],
+     "ret": "str"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "str"
+     ],
+     "str"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "str"
+      ],
+      "str",
+      "func"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a0005",
+   "token": "t_a0005",
+   "name": "whole program of m2_devworlds/f3_s2",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "int",
+    "int"
+   ],
+   "ret": "int",
+   "body": "('ite_i', ('le', ('var', 'h0'), ('var', 'h1')), ('add', ('var', 'h0'), ('var', 'h0')), ('add', ('const', 20), ('var', 'h0')))",
+   "sources": [
+    "m2_devworlds/f3_s2"
+   ],
+   "sessions": [
+    "20261026-023453-f3_s2"
+   ],
+   "derived_from": [],
+   "learned": {
+    "world": "m2_devworlds/f3_s2",
+    "session": "20261026-023453-f3_s2",
+    "run_index": 9,
+    "library_hash": "34cdd7221291243c",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f3_s2"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "int",
+      "min": 5,
+      "max": 74,
+      "n": 8
+     },
+     "h1": {
+      "type": "int",
+      "undetermined_threshold": [
+       19,
+       23
+      ]
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f3_s2"
+    ],
+    "confirmations": 2,
+    "note": "fitted threshold set at the prior mode"
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "int",
+      "int"
+     ],
+     "ret": "int"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "int",
+      "int"
+     ],
+     "int"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "int"
+      ],
+      "int",
+      "func"
+     ]
+    ],
+    "natural": {
+     "1": [
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
+    }
+   }
+  },
+  {
+   "id": "a0006",
+   "token": "t_a0006",
+   "name": "whole program of m2_devworlds/f4_s2",
+   "provenance": "acquired",
+   "kind": "func",
+   "params": [
+    "str"
+   ],
+   "ret": "str",
+   "body": "('ite_s', ('vowel', ('lastc', ('var', 'h0'))), ('cat', ('var', 'h0'), ('const', 'm')), ('cat', ('var', 'h0'), ('cat', ('lastc', ('var', 'h0')), ('const', 'e'))))",
+   "sources": [
+    "m2_devworlds/f4_s2"
+   ],
+   "sessions": [
+    "20261026-023808-f4_s2"
+   ],
+   "derived_from": [],
+   "learned": {
+    "world": "m2_devworlds/f4_s2",
+    "session": "20261026-023808-f4_s2",
+    "run_index": 10,
+    "library_hash": "c821c7f56a32c0e0",
+    "freeze": "unfrozen-dev"
+   },
+   "uses": 1,
+   "use_worlds": [
+    "m2_devworlds/f4_s2"
+   ],
+   "origin": "whole-program",
+   "reliability": {
+    "verified_range": {
+     "h0": {
+      "type": "str",
+      "min_len": 1,
+      "max_len": 12,
+      "n": 10
+     }
+    },
+    "worlds": [
+     "m2_devworlds/f4_s2"
+    ],
+    "confirmations": 1,
+    "note": null
+   },
+   "scope": {
+    "domain": {
+     "params": [
+      "str"
+     ],
+     "ret": "str"
+    },
+    "truth_condition": "an instantiation of this program reproduces the current world's evidence, including probes chosen to separate it from the alternatives"
+   },
+   "role": {
+    "signature": [
+     [
+      "str"
+     ],
+     "str"
+    ],
+    "edges": [],
+    "goal_types": [
+     [
+      [
+       "str"
+      ],
+      "str",
+      "func"
+     ]
+    ]
+   }
+  }
+ ],
+ "corpus": [
+  {
+   "world": "m2_devworlds/f1_s1",
+   "session": "20261026-020556-f1_s1",
+   "run_index": 0,
+   "program": "('t_a0001', ('var', 'x'))",
+   "vtypes": {
+    "x": "int"
+   },
+   "inputs": [
+    5,
+    48,
+    15,
+    56,
+    1,
+    19,
+    31,
+    6,
+    10,
+    21
+   ],
+   "out_type": "int"
+  },
+  {
+   "world": "m2_devworlds/f4_s1",
+   "session": "20261026-021530-f4_s1",
+   "run_index": 3,
+   "program": "('t_a0002', ('var', 'x'))",
+   "vtypes": {
+    "x": "str"
+   },
+   "inputs": [
+    "stone",
+    "ifyn",
+    "f",
+    "b",
+    "vmwqiqzhg",
+    "dcwaqo",
+    "qtdgdtugjiw",
+    "gag",
+    "prkwcietmwgk"
+   ],
+   "out_type": "str"
+  },
+  {
+   "world": "m2_devworlds/f7_s1",
+   "session": "20261026-022204-f7_s1",
+   "run_index": 5,
+   "program": "('t_a0003', ('var', 'x'), ('const', 8))",
+   "vtypes": {
+    "x": "int"
+   },
+   "inputs": [
+    5,
+    84,
+    11,
+    76,
+    0,
+    8,
+    14,
+    61,
+    37
+   ],
+   "out_type": "int"
+  },
+  {
+   "world": "worlds/w01_number_box",
+   "session": "20261026-022600-w01_number_box",
+   "run_index": 6,
+   "program": "('t_s0153', ('var', 'x'), ('var', 'x'), ('const', 2))",
+   "vtypes": {
+    "x": "int"
+   },
+   "inputs": [
+    5,
+    -78,
+    60,
+    -100,
+    -89,
+    57
+   ],
+   "out_type": "int"
+  },
+  {
+   "world": "m2_devworlds/f2_s2",
+   "session": "20261026-023258-f2_s2",
+   "run_index": 8,
+   "program": "('t_a0004', ('var', 'x'))",
+   "vtypes": {
+    "x": "str"
+   },
+   "inputs": [
+    "stone",
+    "ifyn",
+    "n",
+    "prkwcietmwgk",
+    "b",
+    "oooot",
+    "ffffffffffff"
+   ],
+   "out_type": "str"
+  },
+  {
+   "world": "m2_devworlds/f3_s2",
+   "session": "20261026-023453-f3_s2",
+   "run_index": 9,
+   "program": "('t_a0005', ('var', 'x'), ('const', 19))",
+   "vtypes": {
+    "x": "int"
+   },
+   "inputs": [
+    5,
+    74,
+    11,
+    31,
+    19,
+    24,
+    20,
+    61
+   ],
+   "out_type": "int"
+  },
+  {
+   "world": "m2_devworlds/f4_s2",
+   "session": "20261026-023808-f4_s2",
+   "run_index": 10,
+   "program": "('t_a0006', ('var', 'x'))",
+   "vtypes": {
+    "x": "str"
+   },
+   "inputs": [
+    "stone",
+    "ifyn",
+    "f",
+    "prkwcietmwgk",
+    "qtdgdtugjiw",
+    "rciphdj",
+    "vmwqiqzhg",
+    "zvrfwcntdtuo",
+    "oooot",
+    "abcdefghijkl"
+   ],
+   "out_type": "str"
+  },
+  {
+   "world": "m2_devworlds/f5_s2",
+   "session": "20261026-024727-f5_s2",
+   "run_index": 13,
+   "program": "('t_s0097', ('var', 'x'), ('var', 'x'), ('const', 1))",
+   "vtypes": {
+    "x": "int"
+   },
+   "inputs": [
+    5,
+    30,
+    -50,
+    -39,
+    24,
+    -1
+   ],
+   "out_type": "int"
+  }
+ ],
+ "hash": "fcf76b2548ffe566"
+}

@@ -1,0 +1,994 @@
+[
+ {
+  "id": "f0001",
+  "token": "t_f0001",
+  "name": "square",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('mul', ('var', 'h0'), ('var', 'h0'))",
+  "role": {
+   "purpose": "x squared",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0002",
+  "token": "t_f0002",
+  "name": "cube",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('mul', ('var', 'h0'), ('mul', ('var', 'h0'), ('var', 'h0')))",
+  "role": {
+   "purpose": "x cubed",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0003",
+  "token": "t_f0003",
+  "name": "affine",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('add', ('mul', ('var', 'h1'), ('var', 'h0')), ('var', 'h2'))",
+  "role": {
+   "purpose": "a linear law a*x + b",
+   "composes_with": [
+    "square"
+   ],
+   "signature": [
+    [
+     "int",
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0004",
+  "token": "t_f0004",
+  "name": "triangular",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('div', ('mul', ('var', 'h0'), ('add', ('var', 'h0'), ('const', 1))), ('const', 2))",
+  "role": {
+   "purpose": "the n-th triangular number",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0005",
+  "token": "t_f0005",
+  "name": "percent of",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('div', ('mul', ('var', 'h0'), ('var', 'h1')), ('const', 100))",
+  "role": {
+   "purpose": "p percent of x",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0006",
+  "token": "t_f0006",
+  "name": "compound step",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('add', ('var', 'h0'), ('div', ('mul', ('var', 'h0'), ('var', 'h1')), ('const', 100)))",
+  "role": {
+   "purpose": "one period of growth at p percent",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0007",
+  "token": "t_f0007",
+  "name": "halving count",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('iter_count', ('lam', ('div', ('var', 'v'), ('const', 2))), ('lam', ('lt', ('var', 'v'), ('const', 1))), ('var', 'h0'))",
+  "role": {
+   "purpose": "how many halvings to 0",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0008",
+  "token": "t_f0008",
+  "name": "digital root",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('iter_final', ('lam', ('dsum', ('var', 'v'))), ('lam', ('lt', ('var', 'v'), ('const', 10))), ('abs', ('var', 'h0')))",
+  "role": {
+   "purpose": "repeated digit sum",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0009",
+  "token": "t_f0009",
+  "name": "is even",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "bool",
+  "body": "('even', ('var', 'h0'))",
+  "role": {
+   "purpose": "parity",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "bool"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0010",
+  "token": "t_f0010",
+  "name": "sign",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('ite_i', ('lt', ('var', 'h0'), ('const', 0)), ('const', -1), ('ite_i', ('eq_i', ('var', 'h0'), ('const', 0)), ('const', 0), ('const', 1)))",
+  "role": {
+   "purpose": "sign",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0011",
+  "token": "t_f0011",
+  "name": "clamp",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('min2', ('max2', ('var', 'h0'), ('var', 'h1')), ('var', 'h2'))",
+  "role": {
+   "purpose": "keep x within [lo, hi]",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0012",
+  "token": "t_f0012",
+  "name": "abs difference",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('abs', ('sub', ('var', 'h0'), ('var', 'h1')))",
+  "role": {
+   "purpose": "distance between two numbers",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0013",
+  "token": "t_f0013",
+  "name": "last digit",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int"
+  ],
+  "ret": "int",
+  "body": "('mod', ('abs', ('var', 'h0')), ('const', 10))",
+  "role": {
+   "purpose": "units digit",
+   "composes_with": [],
+   "signature": [
+    [
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0014",
+  "token": "t_f0014",
+  "name": "cycle position",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('mod', ('var', 'h0'), ('var', 'h1'))",
+  "role": {
+   "purpose": "position within a cycle of length n",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0015",
+  "token": "t_f0015",
+  "name": "every nth",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "bool",
+  "body": "('eq_i', ('mod', ('var', 'h0'), ('var', 'h1')), ('const', 0))",
+  "role": {
+   "purpose": "true every n steps",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "bool"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0016",
+  "token": "t_f0016",
+  "name": "at least",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "bool",
+  "body": "('le', ('var', 'h1'), ('var', 'h0'))",
+  "role": {
+   "purpose": "x >= t",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "bool"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0017",
+  "token": "t_f0017",
+  "name": "larger of",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('max2', ('var', 'h0'), ('var', 'h1'))",
+  "role": {
+   "purpose": "max",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0018",
+  "token": "t_f0018",
+  "name": "total",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "lint"
+  ],
+  "ret": "int",
+  "body": "('fold_l', ('lam', ('add', ('var', 's'), ('var', 'a'))), ('const', 0), ('var', 'h0'))",
+  "role": {
+   "purpose": "sum of a list",
+   "composes_with": [],
+   "signature": [
+    [
+     "lint"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0019",
+  "token": "t_f0019",
+  "name": "mean",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "lint"
+  ],
+  "ret": "int",
+  "body": "('div', ('sum_l', ('var', 'h0')), ('max2', ('len_l', ('var', 'h0')), ('const', 1)))",
+  "role": {
+   "purpose": "integer mean",
+   "composes_with": [],
+   "signature": [
+    [
+     "lint"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0020",
+  "token": "t_f0020",
+  "name": "spread",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "lint"
+  ],
+  "ret": "int",
+  "body": "('sub', ('max_l', ('var', 'h0')), ('min_l', ('var', 'h0')))",
+  "role": {
+   "purpose": "max minus min",
+   "composes_with": [],
+   "signature": [
+    [
+     "lint"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0021",
+  "token": "t_f0021",
+  "name": "count evens",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "lint"
+  ],
+  "ret": "int",
+  "body": "('len_l', ('filter_l', ('lam', ('even', ('var', 'v'))), ('var', 'h0')))",
+  "role": {
+   "purpose": "how many even elements",
+   "composes_with": [],
+   "signature": [
+    [
+     "lint"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0022",
+  "token": "t_f0022",
+  "name": "running total",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "lint"
+  ],
+  "ret": "lint",
+  "body": "('scan_l', ('lam', ('add', ('var', 's'), ('var', 'a'))), ('const', 0), ('var', 'h0'))",
+  "role": {
+   "purpose": "prefix sums",
+   "composes_with": [],
+   "signature": [
+    [
+     "lint"
+    ],
+    "lint"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0023",
+  "token": "t_f0023",
+  "name": "reverse word",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "body": "('revs', ('var', 'h0'))",
+  "role": {
+   "purpose": "reversal",
+   "composes_with": [],
+   "signature": [
+    [
+     "str"
+    ],
+    "str"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0024",
+  "token": "t_f0024",
+  "name": "rotate left",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "body": "('cat', ('tailc', ('var', 'h0')), ('headc', ('var', 'h0')))",
+  "role": {
+   "purpose": "first letter moved to the end",
+   "composes_with": [],
+   "signature": [
+    [
+     "str"
+    ],
+    "str"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0025",
+  "token": "t_f0025",
+  "name": "rotate right",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "body": "('cat', ('lastc', ('var', 'h0')), ('initc', ('var', 'h0')))",
+  "role": {
+   "purpose": "last letter moved to the front",
+   "composes_with": [],
+   "signature": [
+    [
+     "str"
+    ],
+    "str"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0026",
+  "token": "t_f0026",
+  "name": "caesar",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str",
+   "int"
+  ],
+  "ret": "str",
+  "body": "('shift', ('var', 'h0'), ('var', 'h1'))",
+  "role": {
+   "purpose": "letter shift",
+   "composes_with": [],
+   "signature": [
+    [
+     "str",
+     "int"
+    ],
+    "str"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0027",
+  "token": "t_f0027",
+  "name": "is palindrome",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "body": "('eq_s', ('var', 'h0'), ('revs', ('var', 'h0')))",
+  "role": {
+   "purpose": "reads the same both ways",
+   "composes_with": [],
+   "signature": [
+    [
+     "str"
+    ],
+    "bool"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0028",
+  "token": "t_f0028",
+  "name": "double letters",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "body": "('map_c', ('lam', ('cat', ('var', 'c'), ('var', 'c'))), ('var', 'h0'))",
+  "role": {
+   "purpose": "every letter doubled",
+   "composes_with": [],
+   "signature": [
+    [
+     "str"
+    ],
+    "str"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0029",
+  "token": "t_f0029",
+  "name": "bonus above",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('ite_i', ('lt', ('var', 'h1'), ('var', 'h0')), ('add', ('var', 'h0'), ('var', 'h2')), ('var', 'h0'))",
+  "role": {
+   "purpose": "add a bonus above a threshold",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ },
+ {
+  "id": "f0030",
+  "token": "t_f0030",
+  "name": "capped score",
+  "provenance": "base:fixture",
+  "kind": "func",
+  "params": [
+   "int",
+   "int"
+  ],
+  "ret": "int",
+  "body": "('min2', ('mul', ('var', 'h0'), ('var', 'h1')), ('const', 100))",
+  "role": {
+   "purpose": "points per item, capped at 100",
+   "composes_with": [],
+   "signature": [
+    [
+     "int",
+     "int"
+    ],
+    "int"
+   ],
+   "edges": [],
+   "goal_types": []
+  },
+  "scope": {
+   "domain": {}
+  },
+  "uses": 0,
+  "use_worlds": [],
+  "sources": [],
+  "derived_from": [],
+  "reliability": {}
+ }
+]
